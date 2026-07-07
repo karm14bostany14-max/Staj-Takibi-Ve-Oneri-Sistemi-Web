@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Şirket Kaydı | Staj Pusulası</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="register.css">
+</head>
+
+<body>
+<header class="header">
+  <div class="container nav">
+    <a class="brand" href="../index.php">
+      <span class="brand__text">Staj <b>Pusulası</b></span>
+    </a>
+
+    <nav class="menu">
+      <a class="menu__link" href="../index.php">Ana Sayfa</a>
+      <a class="menu__link" href="login.php">Giriş</a>
+    </nav>
+  </div>
+</header>
+
+<main class="main">
+  <div class="container">
+    <section class="auth">
+
+      <div class="auth__left">
+        <div class="kicker">
+          <span class="kicker__dot"></span>
+          Şirket Başvurusu
+        </div>
+
+        <h1 class="title">Şirket Kaydı</h1>
+        <p class="subtitle">Şirket hesabınız admin onayından sonra aktif olur.</p>
+
+        <div class="info-card">
+          <p class="info-text">
+            Şirket bilgilerinizi eksiksiz doldurun. Başvurunuz admin tarafından incelendikten sonra hesabınız aktif edilecektir.
+          </p>
+        </div>
+      </div>
+
+      <div class="auth__right">
+        <div class="card">
+          <div class="card__head">
+            <div class="card__icon">🏢</div>
+            <div>
+              <div class="card__title">Yeni şirket kaydı</div>
+              <div class="card__desc">Bilgileri eksiksiz doldurun.</div>
+            </div>
+          </div>
+
+          <form class="form" method="POST" action="company_register.php">
+
+            <label class="label">Şirket Adı</label>
+            <input class="input" name="company_name" placeholder="örn: Scramble Bit" required>
+
+            <label class="label">Yetkili Ad Soyad</label>
+            <input class="input" name="fullname" placeholder="örn: Khaled Rukhyess" required>
+
+            <label class="label">Email</label>
+            <input class="input" type="email" name="email" placeholder="örn: info@company.com" required>
+
+            <label class="label">Kullanıcı Adı</label>
+            <input class="input" name="username" placeholder="örn: company_admin" required>
+
+            <label class="label">Şifre</label>
+            <input class="input" type="password" name="password" placeholder="••••••••" required>
+
+            <label class="label">Alan</label>
+            <input class="input" name="field" placeholder="örn: Yazılım ve Teknoloji" required>
+
+            <label class="label">Konum</label>
+            <input class="input" name="location" placeholder="örn: İstanbul / Türkiye" required>
+
+            <label class="label">Açıklama</label>
+            <textarea class="input" name="description" placeholder="Şirket hakkında kısa açıklama"></textarea>
+
+            <button class="btn btn--primary btn--full" type="submit">
+              Şirket Kaydı Gönder
+            </button>
+
+            <div class="divider">
+              <span>zaten hesabın var mı?</span>
+            </div>
+
+            <button type="button" class="btn btn--ghost btn--full" onclick="window.location.href='login.php'">
+              Giriş Yap
+            </button>
+
+          </form>
+        </div>
+      </div>
+
+    </section>
+  </div>
+</main>
+</body>
+</html>
